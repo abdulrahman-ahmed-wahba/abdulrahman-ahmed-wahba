@@ -4,8 +4,9 @@ Agricultural engineer moving into machine learning.
 
 ## About me
 
-- Worked as an irrigation and landscape engineer on large construction projects (2021-2025), and now I am focused on machine learning.
-- Completed courses 1 and 2 of the DeepLearning.AI Machine Learning Specialization and currently studying course 3 (unsupervised learning, recommender systems, reinforcement learning).
+- Agricultural engineer (Ain Shams University) with 3+ years of site experience on irrigation and landscape projects (2021-2025), now focused on machine learning.
+- Completed the DeepLearning.AI Machine Learning Specialization (all 3 courses: supervised learning, neural networks, and unsupervised learning, recommenders and reinforcement learning).
+- Built three end-to-end projects in Python: MNIST digit classification, Kaggle House Prices, and California Housing price prediction. Each one includes baselines, validation, and error analysis.
 - Looking for a machine learning internship or junior role, remote or on-site.
 
 ## Projects
@@ -16,7 +17,14 @@ Agricultural engineer moving into machine learning.
 
 ## Tools
 
-Python, pandas, NumPy, scikit-learn, XGBoost, TensorFlow / Keras, Matplotlib, Google Colab, GitHub.
+- **Language:** Python
+- **Data:** pandas, NumPy, Matplotlib
+- **ML / DL:** scikit-learn, XGBoost, TensorFlow / Keras
+- **Environment:** Google Colab, Jupyter Notebook, GitHub
+
+## Coursework
+
+- DeepLearning.AI Machine Learning Specialization: supervised learning, neural networks, clustering (K-means), anomaly detection, recommender systems, reinforcement learning
 
 ## Connect
 
