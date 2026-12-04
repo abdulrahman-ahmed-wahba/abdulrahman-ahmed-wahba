@@ -1,31 +1,49 @@
-# Hi, I'm Abdulrahman
+# Abdulrahman Ahmed
 
-Agricultural engineer moving into machine learning.
+**Machine Learning · Python**
+
+I build end-to-end machine learning projects in Python: data cleaning, modeling, honest evaluation, and deployment. I measure every model against a simple baseline and state its limits openly.
+
+## Featured project
+
+### [Electricity Load Forecaster](https://github.com/abdulrahman-ahmed-wahba/electricity-load-forecaster) | [Live demo](https://electricity-load-forecaster-ml.streamlit.app/)
+
+A web app where you upload hourly electricity consumption as a CSV. It cleans the data, trains a LightGBM model on it, measures accuracy on a part of your data the model has not seen, and forecasts the next 24 hours.
+
+- Optional location lets the model use weather and public holidays.
+- The accuracy check always compares the model with the simplest forecast, "same hour as yesterday".
+- Limits are stated openly in the README: it was developed on a regional utility dataset, not a single factory.
+
+Results on a held-out test year of public utility data:
+
+| Setup | Mean absolute error |
+|---|---|
+| "Same hour as yesterday" (baseline) | about 935 MW |
+| Model with actual weather | about 408 MW (2.7% of average load) |
+| Model with simulated weather-forecast errors | about 430 to 550 MW |
+
+Built with Python, pandas, LightGBM, scikit-learn, and Streamlit.
+
+## Other projects
+
+- [MNIST Digit Classification](https://github.com/abdulrahman-ahmed-wahba/mnist-digit-classification): a fully connected neural network in Keras that reaches 97.5% accuracy on the test set, compared against baselines, with an error analysis.
+- [Kaggle House Prices](https://github.com/abdulrahman-ahmed-wahba/house-prices-prediction-kaggle): house price prediction with Gradient Boosting and XGBoost for the Kaggle competition.
+- [California Housing Price Prediction](https://github.com/abdulrahman-ahmed-wahba/House-price-prediction): California house price prediction with Linear Regression, Random Forest, and Gradient Boosting, with baselines, validation, and error analysis.
+
+## Skills
+
+Python, pandas, NumPy, scikit-learn, LightGBM, XGBoost, Keras, Streamlit, Git and GitHub. Learning PyTorch.
+
+## Learning
+
+- Completed the DeepLearning.AI Machine Learning Specialization (all 3 courses: supervised learning, neural networks, unsupervised learning, recommenders, and reinforcement learning).
+- Currently studying how large language models work and retrieval-augmented generation (RAG).
 
 ## About me
 
-- Agricultural engineer (Ain Shams University) with 3+ years of site experience on irrigation and landscape projects (2021-2025), now focused on machine learning.
-- Completed the DeepLearning.AI Machine Learning Specialization (all 3 courses: supervised learning, neural networks, and unsupervised learning, recommenders and reinforcement learning).
-- Built three end-to-end projects in Python: MNIST digit classification, Kaggle House Prices, and California Housing price prediction. Each one includes baselines, validation, and error analysis.
-- Looking for a machine learning internship or junior role, remote or on-site.
+Background in agricultural engineering (Ain Shams University), with 3+ years of site experience on irrigation and landscape projects (2021 to 2025). Now focused on machine learning.
 
-## Projects
+## Contact
 
-- [MNIST Digit Classification](https://github.com/samsh437-del/mnist-digit-classification): a neural network that reaches 97.5% accuracy on the test set, compared against baselines, with an error analysis.
-- [Kaggle House Prices](https://github.com/samsh437-del/house-prices-prediction-kaggle): house price prediction with Gradient Boosting and XGBoost for the Kaggle competition.
-- [California Housing Price Prediction](https://github.com/samsh437-del/House-price-prediction): regression project that cut test RMSE from 1.1449 (baseline) to 0.4352 using gradient boosting and feature engineering.
-
-## Tools
-
-- **Language:** Python
-- **Data:** pandas, NumPy, Matplotlib
-- **ML / DL:** scikit-learn, XGBoost, TensorFlow / Keras
-- **Environment:** Google Colab, Jupyter Notebook, GitHub
-
-## Coursework
-
-- DeepLearning.AI Machine Learning Specialization: supervised learning, neural networks, clustering (K-means), anomaly detection, recommender systems, reinforcement learning
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/abdulrahman-ahmed-a1552121a/)
+- LinkedIn: [linkedin.com/in/abdulrahman-ahmed-a1552121a](https://www.linkedin.com/in/abdulrahman-ahmed-a1552121a)
+- Email: [abdulrahmanahmedwahba@gmail.com](mailto:abdulrahmanahmedwahba@gmail.com)
