@@ -6,6 +6,15 @@ I build end-to-end machine learning projects in Python: data cleaning, modeling,
 
 ## Featured project
 
+### [CVMate](https://github.com/abdulrahman-ahmed-wahba/cvmate) | [Live demo](https://cvmate-ml.streamlit.app)
+A retrieval-augmented generation (RAG) assistant for job applications. You paste a job description, and it answers an application question or drafts a cover letter using only facts retrieved from a CV (text embeddings, cosine-similarity retrieval, Gemini API).
+
+- Balanced retrieval: the top project chunks plus the top non-project chunks, because generic skill sections were ranking above projects.
+- Prompt rules against invented claims, checked with a missing skill, a hidden instruction inside the job text, and a job outside the CV's field. The README lists what still fails.
+- The demo runs on a sample CV, and each user enters their own free Gemini API key.
+
+Built with Python, Gemini API, embeddings, and Streamlit.
+
 ### [Electricity Load Forecaster](https://github.com/abdulrahman-ahmed-wahba/electricity-load-forecaster) | [Live demo](https://electricity-load-forecaster-ml.streamlit.app/)
 
 A web app where you upload hourly electricity consumption as a CSV. It cleans the data, trains a LightGBM model on it, measures accuracy on a part of your data the model has not seen, and forecasts the next 24 hours.
