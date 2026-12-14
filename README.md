@@ -40,8 +40,12 @@ Built with Python, pandas, LightGBM, scikit-learn, and Streamlit.
 - [California Housing Price Prediction](https://github.com/abdulrahman-ahmed-wahba/House-price-prediction): California house price prediction with Linear Regression, Random Forest, and Gradient Boosting, with baselines, validation, and error analysis.
 
 ## Skills
+- **Machine learning:** supervised learning, regression, classification, time-series forecasting, feature engineering, cross-validation, baselines, error analysis
+- **LLM applications:** retrieval-augmented generation (RAG), text embeddings, cosine-similarity retrieval, prompt design, prompt-injection testing, Gemini API
+- **Python and libraries:** pandas, NumPy, scikit-learn, LightGBM, XGBoost, Keras
+- **Tools:** Streamlit, Git and GitHub
 
-Python, pandas, NumPy, scikit-learn, LightGBM, XGBoost, Keras, Streamlit, Git and GitHub. Learning PyTorch.
+Learning PyTorch.
 
 ## Learning
 
